@@ -1,4 +1,4 @@
-* logo + bg support
+* ~~logo + bg support~~
 * deduplication for configs, orphans and clientmods
 * better logging
 * nicer error pages
